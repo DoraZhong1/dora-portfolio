@@ -62,8 +62,8 @@ content:
       - {name: skills, label: Skills learned, type: string, list: true}
       - {name: work, label: Class work and projects, type: text}
       - {name: image, label: Course image, type: image}
-      - {name: image_alt, label: Image description, type: string
-        - name: skills
+      - {name: image_alt, label: Image description, type: string}
+  - name: skills
     label: Skills
     type: file
     path: docs/content/skills.json
@@ -97,6 +97,5 @@ content:
             options:
               multiple: true
               extensions: [stl, 3mf, obj, step, stp, f3d, fcstd, dxf, svg, ai, pdf, zip, png, jpg, jpeg, webp, pptx, key, mp4, mov, py, js, ts, html, css, ino, txt, md, json, ipynb, kicad_pcb, kicad_sch, sch, brd]
-          - {name: link, label: External website, GitHub repository or video URL, type: string}
+          - {name: link, label: "External website, GitHub repository or video URL", type: string}
           - {name: link_label, label: External link button label, type: string}
-
