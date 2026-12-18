@@ -1,7 +1,6 @@
 {
   "name": "Dora Zhong",
   "headline": "Hi, I’m Dora Zhong.",
-  "tagline": "Designing, learning, and turning ideas into impact.",
   "intro": "I’m a high school student interested in the intersection of design, engineering, education, and community impact. This is a collection of the things I’ve made, the questions I’ve explored, and what I’m learning along the way.",
   "bio": "I enjoy exploring problems through hands-on learning, building prototypes, and working with others. I’m particularly interested in how creative problem-solving can make opportunities more accessible and improve everyday experiences.",
   "interests": [
@@ -9,10 +8,5 @@
     "STEM education",
     "Engineering & innovation",
     "Community impact"
-  ],
-  "photo": "",
-  "photo_alt": "",
-  "email": "",
-  "github": "",
-  "linkedin": ""
+  ]
 }
