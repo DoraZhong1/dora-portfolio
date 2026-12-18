@@ -1,0 +1,80 @@
+[
+  {
+    "title": "3D Printing",
+    "slug": "3d-printing",
+    "category": "Digital fabrication",
+    "summary": "Designing digital models and turning them into physical prototypes.",
+    "work_label": "3D models and printed designs",
+    "work_description": "CAD models, printable design files, iteration notes, and photographs of finished prints.",
+    "tools": [],
+    "notes": "",
+    "image": "",
+    "image_alt": "",
+    "examples": []
+  },
+  {
+    "title": "Coding",
+    "slug": "coding",
+    "category": "Software development",
+    "summary": "Building websites, developing software, and learning through real projects.",
+    "work_label": "Code and applications",
+    "work_description": "Websites, GitHub repositories, source files, screenshots, and explanations of how projects work.",
+    "tools": [],
+    "notes": "",
+    "image": "",
+    "image_alt": "",
+    "examples": [
+      {
+        "title": "ConectaTutor",
+        "kind": "Web development",
+        "date": "",
+        "description": "A bilingual peer-tutoring website connecting students in San Diego and Tijuana. I contributed to the platform’s design and development.",
+        "image": "",
+        "image_alt": "",
+        "gallery": [],
+        "files": [],
+        "link": "https://conectatutor.com",
+        "link_label": "Visit website"
+      }
+    ]
+  },
+  {
+    "title": "Laser Cutting",
+    "slug": "laser-cutting",
+    "category": "Digital fabrication",
+    "summary": "Creating precise flat designs and assembling them into physical objects.",
+    "work_label": "Laser-cut designs and prototypes",
+    "work_description": "Vector artwork, SVG or DXF cut files, material choices, and photos of assembled designs.",
+    "tools": [],
+    "notes": "",
+    "image": "",
+    "image_alt": "",
+    "examples": []
+  },
+  {
+    "title": "Pitching",
+    "slug": "pitching",
+    "category": "Communication & entrepreneurship",
+    "summary": "Communicating ideas, explaining their value, and presenting projects to an audience.",
+    "work_label": "Pitches and presentations",
+    "work_description": "Pitch decks, presentation notes, competition materials, and links to recorded presentations.",
+    "tools": [],
+    "notes": "",
+    "image": "",
+    "image_alt": "",
+    "examples": []
+  },
+  {
+    "title": "Soldering",
+    "slug": "soldering",
+    "category": "Electronics & prototyping",
+    "summary": "Connecting electronic components to build and test working circuits.",
+    "work_label": "Circuits and electronic builds",
+    "work_description": "Circuit schematics, component lists, wiring designs, and photographs of soldered prototypes.",
+    "tools": [],
+    "notes": "",
+    "image": "",
+    "image_alt": "",
+    "examples": []
+  }
+]
