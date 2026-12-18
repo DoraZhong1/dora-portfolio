@@ -1,0 +1,65 @@
+media:
+  input: docs/uploads
+  output: /uploads
+content:
+  - name: about
+    label: About Me
+    type: file
+    path: docs/content/about.json
+    fields:
+      - {name: name, label: Name, type: string, required: true}
+      - {name: headline, label: Homepage greeting, type: string}
+      - {name: tagline, label: Tagline, type: string}
+      - {name: intro, label: Introduction, type: text}
+      - {name: bio, label: Longer biography, type: text}
+      - {name: interests, label: Interests, type: string, list: true}
+      - {name: photo, label: Portrait or homepage photo, type: image}
+      - {name: photo_alt, label: Photo description, type: string}
+      - {name: email, label: Public contact email (optional), type: string}
+      - {name: github, label: GitHub profile URL, type: string}
+      - {name: linkedin, label: LinkedIn profile URL, type: string}
+  - name: projects
+    label: Projects
+    type: file
+    path: docs/content/projects.json
+    list: true
+    fields:
+      - {name: title, label: Project name, type: string, required: true}
+      - {name: slug, label: URL ID (unique lowercase words separated by hyphens), type: string, required: true}
+      - {name: category, label: Category / focus, type: string}
+      - name: theme
+        label: Cover color if no image
+        type: select
+        options:
+          values:
+          - {value: blue, label: Blood Rose}
+          - {value: teal, label: Warm Ivory}
+          - {value: peach, label: Black Wine}
+          - {value: lilac, label: Vintage Ivory}
+      - {name: summary, label: Short description, type: text}
+      - {name: role, label: My role, type: string}
+      - {name: date, label: Year or date range, type: string}
+      - {name: overview, label: About the project, type: text}
+      - {name: challenge, label: The challenge, type: text}
+      - {name: process, label: My process, type: text}
+      - {name: outcome, label: Outcome / impact, type: text}
+      - {name: reflection, label: What I learned, type: text}
+      - {name: image, label: Project cover image, type: image}
+      - {name: image_alt, label: Cover image description, type: string}
+      - {name: gallery, label: Project photos, type: image, list: true}
+      - {name: link, label: Project website URL, type: string}
+      - {name: link_label, label: Website link text, type: string}
+  - name: classes
+    label: Innovation Classes
+    type: file
+    path: docs/content/classes.json
+    list: true
+    fields:
+      - {name: title, label: Course name, type: string, required: true}
+      - {name: year, label: School year / term, type: string}
+      - {name: status, label: Status (in progress / completed), type: string}
+      - {name: summary, label: Course description, type: text}
+      - {name: skills, label: Skills learned, type: string, list: true}
+      - {name: work, label: Class work and projects, type: text}
+      - {name: image, label: Course image, type: image}
+      - {name: image_alt, label: Image description, type: string}
