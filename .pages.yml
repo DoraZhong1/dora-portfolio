@@ -62,4 +62,41 @@ content:
       - {name: skills, label: Skills learned, type: string, list: true}
       - {name: work, label: Class work and projects, type: text}
       - {name: image, label: Course image, type: image}
-      - {name: image_alt, label: Image description, type: string}
+      - {name: image_alt, label: Image description, type: string
+        - name: skills
+    label: Skills
+    type: file
+    path: docs/content/skills.json
+    list: true
+    fields:
+      - {name: title, label: Skill name, type: string, required: true}
+      - {name: slug, label: URL ID (unique lowercase words separated by hyphens), type: string, required: true}
+      - {name: category, label: Category, type: string}
+      - {name: summary, label: Short description, type: text}
+      - {name: tools, label: Tools and techniques, type: string, list: true}
+      - {name: notes, label: My experience, type: text}
+      - {name: image, label: Skill cover image, type: image}
+      - {name: image_alt, label: Cover image description, type: string}
+      - {name: work_label, label: Work collection title, type: string}
+      - {name: work_description, label: Work collection description, type: text}
+      - name: examples
+        label: Work samples and designs
+        type: object
+        list: true
+        fields:
+          - {name: title, label: Work sample name, type: string, required: true}
+          - {name: kind, label: Type (e.g. CAD design / circuit / pitch), type: string}
+          - {name: date, label: Date or year, type: string}
+          - {name: description, label: Description and process, type: text}
+          - {name: image, label: Preview or finished product photo, type: image}
+          - {name: image_alt, label: Preview image description, type: string}
+          - {name: gallery, label: Additional photos, type: image, list: true}
+          - name: files
+            label: Downloadable design or project files
+            type: file
+            options:
+              multiple: true
+              extensions: [stl, 3mf, obj, step, stp, f3d, fcstd, dxf, svg, ai, pdf, zip, png, jpg, jpeg, webp, pptx, key, mp4, mov, py, js, ts, html, css, ino, txt, md, json, ipynb, kicad_pcb, kicad_sch, sch, brd]
+          - {name: link, label: External website, GitHub repository or video URL, type: string}
+          - {name: link_label, label: External link button label, type: string}
+
